@@ -1,4 +1,4 @@
-print("Hello Git")
+print("Hello Local")
 print("Learning Git")
 print("Learning Push")
 print("Added by teammate")
